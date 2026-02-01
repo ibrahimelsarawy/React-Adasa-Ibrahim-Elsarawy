@@ -61,7 +61,7 @@ export default function Blogs() {
         </div>
       </section>
 
-      <div className="sticky top-20 z-40 bg-[#0a0a0a]/90 backdrop-blur border-y border-[#262626]">
+      <div className="sticky top-16 z-40 bg-[#0a0a0a]/90 backdrop-blur border-y border-[#262626]">
         <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row gap-4 justify-between">
           <input
             type="text"
